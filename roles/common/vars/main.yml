@@ -1,0 +1,2 @@
+admin_user: labuser
+motd_message: "Servidor gerenciado com Ansible (LAB)"

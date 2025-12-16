@@ -1,0 +1,7 @@
+- name: Local system setup
+  hosts: local
+  become: true
+  gather_facts: true
+
+  roles:
+    - common

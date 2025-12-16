@@ -1,0 +1,16 @@
+- name: Update apt cache
+  ansible.builtin.apt:
+    update_cache: yes
+  become: true
+
+- name: Create admin user
+  ansible.builtin.user:
+    name: "{{ admin_user }}"
+    state: present
+    create_home: true
+    shell: /bin/bash
+
+- name: Deploy MOTD banner
+  ansible.builtin.template:
+    src: motd.j2
+    dest: /etc/motd
